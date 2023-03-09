@@ -12,3 +12,9 @@ Learn to day
 
 4-Protect your function using a secret
 
+Learning Tomorrow:
+1-Implement function that runs when data changes Cosmos DB
+2-Implement a function in Azure functions to broadcast changes
+3-Update the client web application
+4-Modity a Vue.js and JavaScript web application to use SignalR
+
