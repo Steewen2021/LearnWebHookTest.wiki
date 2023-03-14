@@ -19,6 +19,7 @@ Learning Tomorrow: Not Done
 4-Modity a Vue.js and JavaScript web application to use SignalR
 
 
+In this module, you published a serverless API with two Azure Functions apps in an instance of Azure API Management. This approach enables you to implement a microservices architecture by coding Azure Functions as serverless components. API Management assembles these microservices into a single API product using a single URL, all while generating consistent behavior imposed by using API Management policies. Done.
 
-New Projet RetailManagement
+New Projet RetailManagement Not Done
 
